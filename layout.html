@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Layout </title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+    }
+
+    header, footer {
+        background: #aefff8;
+        color: rgb(0, 0, 0);
+        padding: 15px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    nav {
+        display: flex;
+        gap: 15px;
+    }
+
+    nav a {
+        color: rgb(0, 38, 255);
+        text-decoration: none;
+    }
+    nav a:hover {
+        text-decoration: underline;
+    }
+
+    main {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 20px;
+        padding: 20px;
+        background: #ffbaba;
+    }
+
+    article {
+        background: rgb(255, 198, 238);
+        padding: 15px;
+        border-radius: 5px;
+        box-shadow: 0px 0px 5px rgba(0,0,0,0.1);
+    }
+
+    aside {
+        background: #ffdede;
+        padding: 15px;
+        border-radius: 5px;
+    }
+
+    @media (max-width: 768px) {
+        main {
+            grid-template-columns: 1fr;
+        }
+        header, footer {
+            flex-direction: column;
+            text-align: center;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>My Github Page</h1>
+    <nav>
+        <a href="https://github.com/dashboard">Home</a>
+        <a href="https://github.com/Sowmya-rani-hub/task1">Respiratory</a>
+    </nav>
+</header>
+
+<main>
+    <article>
+        <h2>Main Content</h2>
+        <p>Hi, My name is Sowmya Rani. I am working as an intern at ApexPlanet from past two weeks.</p>
+        <p>To talk about my occupation, I am a final year ECE student at MLRIT and I am very much interested in doing the internship on Wed Development.</p>
+        <p>This is my web page where you can find my Github Account.</p>
+    </article>
+    <aside>
+        <h2>My Interests</h2>
+        <p>I am mostly interested in Embedded systems and VLSI. However, I am also interested in domains like Python, Web Development as well as in the domains of non-technical internships.</p>
+    </aside>
+</main>
+
+<footer>
+    <p>&copy; 2025 My Web Page</p>
+    <p>Follow us: Facebook | Twitter | Instagram</p>
+</footer>
+
+</body>
+</html>
